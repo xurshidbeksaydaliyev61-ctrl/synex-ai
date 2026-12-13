@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: #050508;
+    color: #f1f5f9;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  [role="button"],
+  a {
+    touch-action: manipulation;
+  }
+
+  @media (max-width: 639px) {
+    input,
+    textarea,
+    select {
+      font-size: 16px !important;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.3);
+}
+
+/* Markdown prose polish for dark black + blue/purple theme */
+.synex-markdown {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #e2e8f0;
+  word-break: break-word;
+}
+
+.synex-markdown > *:first-child {
+  margin-top: 0;
+}
+
+.synex-markdown > *:last-child {
+  margin-bottom: 0;
+}
+
+.synex-markdown p {
+  margin: 0.65rem 0;
+}
+
+.synex-markdown h1,
+.synex-markdown h2,
+.synex-markdown h3,
+.synex-markdown h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #f8fafc;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.35;
+}
+
+.synex-markdown h1 {
+  font-size: 1.35rem;
+}
+
+.synex-markdown h2 {
+  font-size: 1.15rem;
+}
+
+.synex-markdown h3 {
+  font-size: 1.02rem;
+}
+
+.synex-markdown ul,
+.synex-markdown ol {
+  margin: 0.6rem 0;
+  padding-left: 1.4rem;
+}
+
+.synex-markdown ul {
+  list-style-type: disc;
+}
+
+.synex-markdown ol {
+  list-style-type: decimal;
+}
+
+.synex-markdown li {
+  margin: 0.3rem 0;
+}
+
+.synex-markdown a {
+  color: #60a5fa;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.synex-markdown a:hover {
+  color: #93c5fd;
+}
+
+.synex-markdown blockquote {
+  margin: 0.75rem 0;
+  padding: 0.65rem 1rem;
+  border-radius: 0.65rem;
+  border: 1px solid rgba(99, 102, 241, 0.22);
+  background: rgba(15, 23, 42, 0.55);
+  color: #cbd5e1;
+}
+
+.synex-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9rem 0;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.synex-markdown th,
+.synex-markdown td {
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.synex-markdown th {
+  background: rgba(30, 41, 59, 0.5);
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.synex-markdown hr {
+  border: 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  margin: 1rem 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

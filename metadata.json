@@ -1,0 +1,10 @@
+{
+  "name": "Remix SYNEX AI",
+  "description": "Multilingual AI chatbot with real-time voice chat, image analysis, image generation, and persistent chat history.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

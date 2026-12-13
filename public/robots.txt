@@ -1,0 +1,15 @@
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /login
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /login
+
+Sitemap: https://synex-ai.ai.studio/sitemap.xml
